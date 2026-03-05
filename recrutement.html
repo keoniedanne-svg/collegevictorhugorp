@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collège Victor Hugo - Recrutement</title>
+    <style>
+        :root {
+            --primary: #1a237e;
+            --secondary: #3949ab;
+            --accent: #ff6b6b;
+            --success: #4caf50;
+            --light: #f5f7fa;
+            --dark: #1a237e;
+            --gradient: linear-gradient(135deg, #1a237e 0%, #3949ab 100%);
+        }
+        
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Segoe UI', 'Poppins', sans-serif;
+            background: var(--light);
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        header {
+            background: var(--gradient);
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+        }
+        
+        header h1 { font-size: 2.5em; margin-bottom: 10px; }
+        header p { opacity: 0.9; }
+        
+        nav {
+            background: white;
+            display: flex;
+            justify-content: center;
+            padding: 15px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        nav a {
+            color: var(--primary);
+            text-decoration: none;
+            margin: 0 25px;
+            font-weight: 600;
+            padding: 12px 25px;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+        }
+        
+        nav a:hover {
+            color: var(--accent);
+            background: var(--light);
+        }
+        
+        .container {
+            max-width: 700px;
+            margin: 60px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            color: var(--primary);
+            text-align: center;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: #7f8c8d;
+            margin-bottom: 40px;
+            font-size: 1.1em;
+        }
+        
+        .form-group {
+            margin-bottom: 25px;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 600;
+            color: var(--primary);
+            font-size: 0.95em;
+        }
+        
+        input, select, textarea {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            box-sizing: border-box;
+            font-family: inherit;
+        }
+        
+        input:focus, select:focus, textarea:focus {
+            border-color: var(--secondary);
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(57, 73, 171, 0.1);
+        }
+        
+        textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+        
+        button {
+            width: 100%;
+            padding: 18px;
+            background: var(--gradient);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.1em;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-top: 10px;
+            box-shadow: 0 5px 20px rgba(26, 35, 126, 0.3);
+        }
+        
+        button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(26, 35, 126, 0.4);
+        }
+        
+        button:active {
+            transform: translateY(-1px);
+        }
+        
+        #status {
+            margin-top: 25px;
+            text-align: center;
+            font-weight: bold;
+            padding: 15px;
+            border-radius: 10px;
+            display: none;
+        }
+        
+        .success {
+            background-color: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+        
+        .error {
+            background-color: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+        
+        .info-box {
+            background: var(--light);
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            border-left: 4px solid var(--accent);
+        }
+        
+        .info-box h3 {
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+        
+        .info-box p {
+            color: #666;
+            font-size: 0.95em;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: var(--gradient);
+            color: white;
+            margin-top: 60px;
+        }
+        
+        footer a {
+            color: white;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>💼 Collège Victor Hugo</h1>
+    <p>Formulaire de Recrutement</p>
+</header>
+
+<nav>
+    <a href="index.html">🏠 Accueil</a>
+    <a href="effectif.html">👥 Effectif</a>
+    <a href="recrutement.html">💼 Recrutement</a>
+</nav>
+
+<div class="container">
+    <h1>Postuler au Collège</h1>
+    <p class="subtitle">Remplissez ce formulaire pour rejoindre notre équipe.</p>
+    
+    <div class="info-box">
+        <h3>ℹ️ Informations</h3>
+        <p>Vos réponses seront envoyées directement sur notre serveur Discord. Prenez le temps de bien rédiger vos motivations.</p>
+    </div>
+    
+    <form id="recruitmentForm">
+        <div class="form-group">
+            <label for="nom_rp">Nom RP :</label>
+            <input type="text" id="nom_rp" name="nom_rp" placeholder="Votre nom de rôleplay" required>
+        </div>
+
+        <div class="form-group">
+            <label for="prenom_rp">Prénom RP :</label>
+            <input type="text" id="prenom_rp" name="prenom_rp" placeholder="Votre prénom de rôleplay" required>
+        </div>
+
+        <div class="form-group">
+            <label for="age_irl">Âge IRL :</label>
+            <input type="number" id="age_irl" name="age_irl" placeholder="Votre âge réel" required>
+        </div>
+
+        <div class="form-group">
+            <label for="poste">Poste souhaité :</label>
+            <select id="poste" name="poste" required>
+                <option value="">-- Choisir un poste --</option>
+                <option value="Principal">Principal</option>
+                <option value="Principal Adjoint">Principal Adjoint</option>
+                <option value="Assistant de Direction">Assistant de Direction</option>
+                <option value="Secrétaire Générale">Secrétaire Générale</option>
+                <option value="CPE">CPE</option>
+                <option value="AED">AED</option>
+                <option value="Professeur SVT">Professeur SVT</option>
+                <option value="Professeur Physique">Professeur Physique</option>
+                <option value="Professeur Maths">Professeur Maths</option>
+                <option value="Professeur Anglais">Professeur Anglais</option>
+                <option value="Professeur EPS (2 postes ouverts)">Professeur EPS (2 postes ouverts)</option>
+                <option value="Professeur Histoire">Professeur Histoire</option>
+                <option value="Professeur Français">Professeur Français</option>
+                <option value="Professeur Musique">Professeur Musique</option>
+                <option value="Professeur Technologie">Professeur Technologie</option>
+                <option value="Personnel CDI">Personnel CDI</option>
+                <option value="Infirmière">Infirmière</option>
+                <option value="Conseiller d'Orientation">Conseiller d'Orientation</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="motivations">Motivations :</label>
+            <textarea id="motivations" name="motivations" rows="4" placeholder="Pourquoi voulez-vous rejoindre le collège ?" required></textarea>
+        </div>
+
+        <div class="form-group">
+            <label for="pourquoi">Pourquoi vous et pas un autre ?</label>
+            <textarea id="pourquoi" name="pourquoi" rows="4" placeholder="Vos atouts et compétences" required></textarea>
+        </div>
+
+        <button type="submit">🚀 Envoyer ma candidature</button>
+    </form>
+    <div id="status"></div>
+</div>
+
+<footer>
+    <p>&copy; 2023 Collège Victor Hugo - Site de RP</p>
+    <p><a href="https://discord.gg/RN9C5AKz" target="_blank">Rejoindre le Discord</a></p>
+</footer>
+
+<script>
+    document.getElementById('recruitmentForm').addEventListener('submit', function(e) {
+        e.preventDefault(); // Empêche le rechargement de la page
+
+        const statusDiv = document.getElementById('status');
+        const btn = this.querySelector('button');
+        
+        // Récupération des données
+        const nom = document.getElementById('nom_rp').value;
+        const prenom = document.getElementById('prenom_rp').value;
+        const age = document.getElementById('age_irl').value;
+        const poste = document.getElementById('poste').value;
+        const motivations = document.getElementById('motivations').value;
+        const pourquoi = document.getElementById('pourquoi').value;
+
+        // Configuration du Webhook Discord
+        const webhookURL = "https://discord.com/api/webhooks/1478469787007848511/LGt57eTozLt0X7bSiqGLfpKpYi4TYiiNbe3zlQ3R8zFf6G-fHQwoGuMQqvC7rOQHj1aJ";
+
+        // Formatage du message pour Discord
+        const payload = {
+            content: "📝 **Nouvelle Candidature au Collège Victor Hugo**",
+            embeds: [
+                {
+                    title: "Candidature de " + prenom + " " + nom,
+                    color: 5763719, // Couleur bleue
+                    fields: [
+                        { name: "Nom RP", value: nom, inline: true },
+                        { name: "Prénom RP", value: prenom, inline: true },
+                        { name: "Âge IRL", value: age, inline: true },
+                        { name: "Poste", value: poste, inline: true },
+                        { name: "Motivations", value: motivations, inline: false },
+                        { name: "Pourquoi vous ?", value: pourquoi, inline: false }
+                    ],
+                    footer: { text: "Envoyé via le site web" },
+                    timestamp: new Date().toISOString()
+                }
+            ]
+        };
+
+        // Envoi au Webhook
+        fetch(webhookURL, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify(payload)
+        })
+        .then(response => {
+            if (response.ok) {
+                statusDiv.style.display = 'block';
+                statusDiv.className = 'success';
+                statusDiv.innerHTML = "✅ <strong>Candidature envoyée avec succès !</strong><br>Votre réponse sera traitée par l'équipe.";
+                document.getElementById('recruitmentForm').reset();
+            } else {
+                statusDiv.style.display = 'block';
+                statusDiv.className = 'error';
+                statusDiv.innerHTML = "❌ <strong>Erreur lors de l'envoi.</strong><br>Vérifiez la console (F12) ou contactez l'admin.";
+                console.error("Erreur Discord:", response);
+            }
+        })
+        .catch(error => {
+            statusDiv.style.display = 'block';
+            statusDiv.className = 'error';
+            statusDiv.innerHTML = "❌ <strong>Erreur de connexion.</strong><br>Le site doit être hébergé pour fonctionner.<br><small>Console (F12) pour plus d'infos</small>";
+            console.error("Erreur:", error);
+        });
+    });
+</script>
+
+</body>
+</html>

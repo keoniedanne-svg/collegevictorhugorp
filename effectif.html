@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collège Victor Hugo - Effectif</title>
+    <style>
+        :root {
+            --primary: #1a237e;
+            --secondary: #3949ab;
+            --accent: #ff6b6b;
+            --success: #4caf50;
+            --warning: #ff9800;
+            --light: #f5f7fa;
+            --dark: #1a237e;
+            --gradient: linear-gradient(135deg, #1a237e 0%, #3949ab 100%);
+        }
+        
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Segoe UI', 'Poppins', sans-serif;
+            background: var(--light);
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        header {
+            background: var(--gradient);
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+        }
+        
+        header h1 { font-size: 2.5em; margin-bottom: 10px; }
+        header p { opacity: 0.9; }
+        
+        nav {
+            background: white;
+            display: flex;
+            justify-content: center;
+            padding: 15px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        nav a {
+            color: var(--primary);
+            text-decoration: none;
+            margin: 0 25px;
+            font-weight: 600;
+            padding: 12px 25px;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+        }
+        
+        nav a:hover {
+            color: var(--accent);
+            background: var(--light);
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 60px auto;
+            padding: 0 30px;
+        }
+        
+        h1 {
+            color: var(--primary);
+            text-align: center;
+            margin-bottom: 50px;
+            font-size: 2.5em;
+        }
+        
+        .category {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+        }
+        
+        .category:hover {
+            transform: translateY(-5px);
+        }
+        
+        .category h2 {
+            color: var(--secondary);
+            margin-top: 0;
+            border-left: 5px solid var(--accent);
+            padding-left: 20px;
+            margin-bottom: 25px;
+            font-size: 1.8em;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+        
+        th {
+            background: var(--light);
+            color: var(--primary);
+            font-weight: 600;
+        }
+        
+        tr:last-child td { border-bottom: none; }
+        
+        tr:hover { background: var(--light); }
+        
+        .empty { color: #95a5a6; font-weight: bold; }
+        .full { color: var(--success); font-weight: bold; }
+        .searching { color: var(--warning); font-weight: bold; font-style: italic; }
+        
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: var(--gradient);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            margin-top: 20px;
+        }
+        
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 20px rgba(26, 35, 126, 0.4);
+        }
+        
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: var(--gradient);
+            color: white;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>👥 Collège Victor Hugo</h1>
+    <p>Page des Effectifs</p>
+</header>
+
+<nav>
+    <a href="index.html">🏠 Accueil</a>
+    <a href="effectif.html">👥 Effectif</a>
+    <a href="recrutement.html">💼 Recrutement</a>
+</nav>
+
+<div class="container">
+    <h1>État des lieux du personnel</h1>
+    
+    <div class="category">
+        <h2>🏛️ Administration</h2>
+        <table>
+            <tr><th>Poste</th><th>Nombre</th></tr>
+            <tr><td>Principal</td><td class="full">2</td></tr>
+            <tr><td>Principal Adjoint</td><td class="full">1</td></tr>
+            <tr><td>Assistant de Direction</td><td class="empty">0</td></tr>
+            <tr><td>Secrétaire Générale de Direction</td><td class="full">1</td></tr>
+        </table>
+    </div>
+
+    <div class="category">
+        <h2>🎓 Vie Scolaire</h2>
+        <table>
+            <tr><th>Poste</th><th>Nombre</th></tr>
+            <tr><td>CPE (Conseiller Principal d'Éducation)</td><td class="full">1</td></tr>
+            <tr><td>AED (Agent d'Éducation)</td><td class="empty">0</td></tr>
+            <tr><td>Personnel CDI</td><td class="empty">0</td></tr>
+        </table>
+    </div>
+
+    <div class="category">
+        <h2>📚 Enseignants</h2>
+        <table>
+            <tr><th>Poste</th><th>Nombre</th></tr>
+            <tr><td>Professeur SVT</td><td class="empty">0</td></tr>
+            <tr><td>Professeur Physique-Chimie</td><td class="empty">0</td></tr>
+            <tr><td>Professeur Mathématiques</td><td class="empty">0</td></tr>
+            <tr><td>Professeur Anglais</td><td class="empty">0</td></tr>
+            <tr><td>Professeur EPS</td><td class="searching">0 (Recherche 2 profs)</td></tr>
+            <tr><td>Professeur Art</td><td class="empty">0</td></tr>
+            <tr><td>Professeur Histoire-Géo</td><td class="full">1</td></tr>
+            <tr><td>Professeur Français</td><td class="full">1</td></tr>
+            <tr><td>Professeur Musique</td><td class="full">1</td></tr>
+            <tr><td>Professeur Technologie</td><td class="full">1</td></tr>
+        </table>
+    </div>
+
+    <div class="category">
+        <h2>🏥 Autres Services</h2>
+        <table>
+            <tr><th>Poste</th><th>Nombre</th></tr>
+            <tr><td>Infirmière</td><td class="full">1</td></tr>
+            <tr><td>Conseiller d'Orientation</td><td class="empty">0</td></tr>
+        </table>
+    </div>
+
+    <div style="text-align: center;">
+        <a href="recrutement.html" class="btn">💼 Postuler maintenant</a>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2023 Collège Victor Hugo - Site de RP</p>
+</footer>
+
+</body>
+</html>
